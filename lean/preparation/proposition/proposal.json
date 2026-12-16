@@ -1,0 +1,99 @@
+{
+  "clauses": [
+    {
+      "excerpt": "(n-k)^2+k^2+2[[(k+1)(n-k)\\frac{k^2-1}{k^2+k-\\sqrt{2k+2}} ]]",
+      "id": "printed-1",
+      "lean_fragment": "2 * (⌊stripRatio37327 k * (n - k : ℕ)⌋₊ + 1)",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "minimal value",
+      "id": "printed-2",
+      "lean_fragment": "optimizedCost37327",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "n-2",
+      "id": "printed-3",
+      "lean_fragment": "k ≤ n - 2",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "(\\ln(U(n)-n^2))/(\\ln n)",
+      "id": "printed-4",
+      "lean_fragment": "Real.log ((optimizedCost37327 n : ℝ) - (n : ℝ)^2) / Real.log n",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "seems to converge to 3/4",
+      "id": "printed-5",
+      "lean_fragment": "𝓝 (3/4 : ℝ)",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "open-question",
+  "producer_operation": "site-publication-98fa5578c60c5a65dc55cfd28154020e6128a366",
+  "reading": {
+    "en": {
+      "contribution": "Logarithmic exponent of the optimized polyomino excess",
+      "credit": "Carolus states the numerical claim in an August 2011 comment. Alexander Soifer defines the strict integer rounding used in the expression. The wording of the computations and the cost formula are preserved in the quotation.",
+      "motivation": "For the printed cost, the surplus is exactly two from order nine onward. The logarithmic ratio therefore tends to zero.",
+      "statement": "Does $\\log(U(n)-n^2)/\\log n$ tend to $3/4$ as $n$ tends to infinity?",
+      "title": "Logarithmic exponent of the optimized polyomino excess"
+    },
+    "zh": {
+      "contribution": "最优多格骨牌表达式超额的对数指数",
+      "credit": "Carolus 在 2011 年 8 月的留言中给出这一数值断言。式中的严格整数取整沿用 Alexander Soifer 的定义。 引文保留报告计算结果的措辞及印刷公式。",
+      "motivation": "对印刷公式，从九阶起超额恰为二。因此原帖所列对数比值趋于零。",
+      "statement": "当 $n$ 趋于无穷时，$\\log(U(n)-n^2)/\\log n$ 是否趋于 $3/4$？",
+      "title": "最优多格骨牌表达式超额的对数指数"
+    }
+  },
+  "repository": "lean4human/L4H-20261216-232551-51BB-ExcessExponentForPrintedPolyominoCost",
+  "review_scope": {
+    "boundary_cases": "At order four the parameter two is the only choice. Smaller orders are outside the finite comparison and do not affect the limits.",
+    "correspondence": {
+      "conclusion": "Does $\\log(U(n)-n^2)/\\log n$ tend to $3/4$ as $n$ tends to infinity?",
+      "correspondence": "For the printed cost, the surplus is exactly two from order nine onward. The logarithmic ratio therefore tends to zero.",
+      "definitions": "The finite set of candidate costs has its minimum at the natural infimum. The least minimizing parameter is the smallest admissible parameter with that value.",
+      "hypotheses": "For $n\\ge4$, minimize over integers $2\\le k\\le n-2$. Write $\\lceil\\!\\lceil x\\rceil\\!\\rceil$ for the least integer strictly greater than $x$. The minimized expression is $(n-k)^2+k^2+2\\lceil\\!\\lceil (k+1)(n-k)(k^2-1)/(k^2+k-\\sqrt{2k+2})\\rceil\\!\\rceil$. This target uses the formula exactly as printed in comment 7011. Its reported computations disagree with that formula. For the printed cost, the surplus is exactly two from order nine onward. The logarithmic ratio therefore tends to zero.",
+      "reviewer": "site-review-fNKlhiqdftS3e2DJUW5tjUZCYD3clyi3D6bQ7art-Dw",
+      "scope": "Comment 7011 fixes the printed cost and integer range. The confirmed discrepancy concerns those exact quantities.",
+      "source_statement": "Does $\\log(U(n)-n^2)/\\log n$ tend to $3/4$ as $n$ tends to infinity?"
+    },
+    "dependencies": "Natural floor plus one is the strict integer ceiling of the nonnegative argument. Soifer defines this strict rounding convention.",
+    "domains": "Integer orders at least four, integer parameters in the reported range, and real arithmetic inside the brackets.",
+    "nonvacuity": "Parameter two is admissible for each order at least four, so both the minimum cost and least minimizing parameter exist.",
+    "preparer": "site-publication-98fa5578c60c5a65dc55cfd28154020e6128a366",
+    "reviewer": "site-review-fNKlhiqdftS3e2DJUW5tjUZCYD3clyi3D6bQ7art-Dw",
+    "source_sha256": "fbde06cb93f27ec7d1776b9c17c251768a534ba69679f211159308b13027ab70",
+    "target_digest": "fd07a393fb67166ea4294da18228897fcae11c708f3b095beabea7e8e89a2ddd"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Carolus"
+    ],
+    "locator": "Open Problem Garden, node 37327, comment 7011, August 1, 2011, excess exponent",
+    "path": "README.md",
+    "prior_credit": "Carolus states the numerical claim in an August 2011 comment. Alexander Soifer defines the strict integer rounding used in the expression. The wording of the computations and the cost formula are preserved in the quotation.",
+    "revision": "98fa5578c60c5a65dc55cfd28154020e6128a366",
+    "sha256": "fbde06cb93f27ec7d1776b9c17c251768a534ba69679f211159308b13027ab70"
+  },
+  "source_digest": "fbde06cb93f27ec7d1776b9c17c251768a534ba69679f211159308b13027ab70",
+  "sources": {
+    "README.md": {
+      "sha256": "fbde06cb93f27ec7d1776b9c17c251768a534ba69679f211159308b13027ab70"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib\n\nopen Filter Topology\n\nnoncomputable def stripRatio37327 (k : ℕ) : ℝ :=\n  ((k : ℝ) + 1) * ((k : ℝ)^2 - 1) / ((k : ℝ)^2 + k - Real.sqrt (2 * (k : ℝ) + 2))\n\nnoncomputable def printedCost37327 (n k : ℕ) : ℕ :=\n  (n - k)^2 + k^2 + 2 * (⌊stripRatio37327 k * (n - k : ℕ)⌋₊ + 1)\n\nnoncomputable def optimizedCost37327 (n : ℕ) : ℕ :=\n  sInf {u : ℕ | ∃ k : ℕ, 2 ≤ k ∧ k ≤ n - 2 ∧ printedCost37327 n k = u}\n\ndef wishpool_target_prop : Prop :=\n  Tendsto (fun n : ℕ => Real.log ((optimizedCost37327 n : ℝ) - (n : ℝ)^2) / Real.log n)\n    atTop (𝓝 (3/4 : ℝ))\n",
+    "state": "preparing",
+    "target_digest": "fd07a393fb67166ea4294da18228897fcae11c708f3b095beabea7e8e89a2ddd"
+  },
+  "target_id": "proposition"
+}

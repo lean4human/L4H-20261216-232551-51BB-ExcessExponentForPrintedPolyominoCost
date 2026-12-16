@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "open-question",
-      "state": "preparing",
-      "target_digest": "fd07a393fb67166ea4294da18228897fcae11c708f3b095beabea7e8e89a2ddd",
-      "source": {
-        "revision": "98fa5578c60c5a65dc55cfd28154020e6128a366",
-        "path": "README.md",
-        "sha256": "fbde06cb93f27ec7d1776b9c17c251768a534ba69679f211159308b13027ab70",
-        "authors": [
-          "Carolus"
-        ],
-        "locator": "Open Problem Garden, node 37327, comment 7011, August 1, 2011, excess exponent",
-        "prior_credit": "Carolus states the numerical claim in an August 2011 comment. Alexander Soifer defines the strict integer rounding used in the expression. The wording of the computations and the cost formula are preserved in the quotation."
-      },
       "reading": {
         "en": {
           "statement": "Does $\\log(U(n)-n^2)/\\log n$ tend to $3/4$ as $n$ tends to infinity?",
@@ -35,7 +23,43 @@
           "title": "最优多格骨牌表达式超额的对数指数",
           "value": "核验印刷公式并记录它与原帖计算结果的差异。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "At order four the parameter two is the only choice. Smaller orders are outside the finite comparison and do not affect the limits.",
+        "correspondence": {
+          "conclusion": "Does $\\log(U(n)-n^2)/\\log n$ tend to $3/4$ as $n$ tends to infinity?",
+          "correspondence": "For the printed cost, the surplus is exactly two from order nine onward. The logarithmic ratio therefore tends to zero.",
+          "definitions": "The finite set of candidate costs has its minimum at the natural infimum. The least minimizing parameter is the smallest admissible parameter with that value.",
+          "hypotheses": "For $n\\ge4$, minimize over integers $2\\le k\\le n-2$. Write $\\lceil\\!\\lceil x\\rceil\\!\\rceil$ for the least integer strictly greater than $x$. The minimized expression is $(n-k)^2+k^2+2\\lceil\\!\\lceil (k+1)(n-k)(k^2-1)/(k^2+k-\\sqrt{2k+2})\\rceil\\!\\rceil$. This target uses the formula exactly as printed in comment 7011. Its reported computations disagree with that formula. For the printed cost, the surplus is exactly two from order nine onward. The logarithmic ratio therefore tends to zero.",
+          "reviewer": "site-review-fNKlhiqdftS3e2DJUW5tjUZCYD3clyi3D6bQ7art-Dw",
+          "scope": "Comment 7011 fixes the printed cost and integer range. The confirmed discrepancy concerns those exact quantities.",
+          "source_statement": "Does $\\log(U(n)-n^2)/\\log n$ tend to $3/4$ as $n$ tends to infinity?"
+        },
+        "dependencies": "Natural floor plus one is the strict integer ceiling of the nonnegative argument. Soifer defines this strict rounding convention.",
+        "domains": "Integer orders at least four, integer parameters in the reported range, and real arithmetic inside the brackets.",
+        "evidence": {
+          "audit_sha256": "134fa651660b6bb64db3e7438470c3f38da2d2dc45436fb646811d58dc4c259d",
+          "owner_pull_request": 1,
+          "proposal_sha256": "f0bd03460bba8e1192cfaa7c8e4fe38821830f05656498b7af90cf502f4cdb86"
+        },
+        "nonvacuity": "Parameter two is admissible for each order at least four, so both the minimum cost and least minimizing parameter exist.",
+        "preparer": "site-publication-98fa5578c60c5a65dc55cfd28154020e6128a366",
+        "reviewer": "site-review-fNKlhiqdftS3e2DJUW5tjUZCYD3clyi3D6bQ7art-Dw",
+        "source_sha256": "fbde06cb93f27ec7d1776b9c17c251768a534ba69679f211159308b13027ab70",
+        "target_digest": "fd07a393fb67166ea4294da18228897fcae11c708f3b095beabea7e8e89a2ddd"
+      },
+      "source": {
+        "authors": [
+          "Carolus"
+        ],
+        "locator": "Open Problem Garden, node 37327, comment 7011, August 1, 2011, excess exponent",
+        "path": "README.md",
+        "prior_credit": "Carolus states the numerical claim in an August 2011 comment. Alexander Soifer defines the strict integer rounding used in the expression. The wording of the computations and the cost formula are preserved in the quotation.",
+        "revision": "98fa5578c60c5a65dc55cfd28154020e6128a366",
+        "sha256": "fbde06cb93f27ec7d1776b9c17c251768a534ba69679f211159308b13027ab70"
+      },
+      "state": "ready",
+      "target_digest": "fd07a393fb67166ea4294da18228897fcae11c708f3b095beabea7e8e89a2ddd"
     }
   }
 }

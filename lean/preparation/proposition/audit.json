@@ -1,0 +1,73 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Values before order four have no effect on the limit at infinity.",
+      "clause": "printed-1",
+      "conclusion": "The logarithm applies to the excess alone. Choosing the parameter two below the order eventually gives excess two, so the claim is faithfully stated but refutable.",
+      "definitions": "Floor plus one on the positive real strip term implements the strict rounding even at integers.",
+      "dependencies": "Subtracting the parameter from the strip ratio gives a numerator equal to the parameter times the radical minus the parameter minus one, which is positive for parameters at least two.",
+      "hypotheses": "The parameter runs from two to the order minus two. The strip denominator is strictly positive throughout.",
+      "nonvacuity": "Parameter two is available at every order from four onward. A finite nonempty set of costs has a least member.",
+      "quantifiers": "The order tends to infinity after taking the minimum independently at each order.",
+      "scope_and_credit": "The August comment reports the conjectured behavior. The cited adjudication refutes it for the printed formula, whose rounding follows Soifer.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Values before order four have no effect on the limit at infinity.",
+      "clause": "printed-2",
+      "conclusion": "The logarithm applies to the excess alone. Choosing the parameter two below the order eventually gives excess two, so the claim is faithfully stated but refutable.",
+      "definitions": "The natural infimum of the finite nonempty image is its minimum.",
+      "dependencies": "Subtracting the parameter from the strip ratio gives a numerator equal to the parameter times the radical minus the parameter minus one, which is positive for parameters at least two.",
+      "hypotheses": "The parameter runs from two to the order minus two. The strip denominator is strictly positive throughout.",
+      "nonvacuity": "Parameter two is available at every order from four onward. A finite nonempty set of costs has a least member.",
+      "quantifiers": "The order tends to infinity after taking the minimum independently at each order.",
+      "scope_and_credit": "The August comment reports the conjectured behavior. The cited adjudication refutes it for the printed formula, whose rounding follows Soifer.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Values before order four have no effect on the limit at infinity.",
+      "clause": "printed-3",
+      "conclusion": "The logarithm applies to the excess alone. Choosing the parameter two below the order eventually gives excess two, so the claim is faithfully stated but refutable.",
+      "definitions": "Both bounds on the integer parameter are inclusive.",
+      "dependencies": "Subtracting the parameter from the strip ratio gives a numerator equal to the parameter times the radical minus the parameter minus one, which is positive for parameters at least two.",
+      "hypotheses": "The parameter runs from two to the order minus two. The strip denominator is strictly positive throughout.",
+      "nonvacuity": "Parameter two is available at every order from four onward. A finite nonempty set of costs has a least member.",
+      "quantifiers": "The order tends to infinity after taking the minimum independently at each order.",
+      "scope_and_credit": "The August comment reports the conjectured behavior. The cited adjudication refutes it for the printed formula, whose rounding follows Soifer.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Values before order four have no effect on the limit at infinity.",
+      "clause": "printed-4",
+      "conclusion": "The logarithm applies to the excess alone. Choosing the parameter two below the order eventually gives excess two, so the claim is faithfully stated but refutable.",
+      "definitions": "The logarithmic denominator uses the order itself, not the square of the order.",
+      "dependencies": "Subtracting the parameter from the strip ratio gives a numerator equal to the parameter times the radical minus the parameter minus one, which is positive for parameters at least two.",
+      "hypotheses": "The parameter runs from two to the order minus two. The strip denominator is strictly positive throughout.",
+      "nonvacuity": "Parameter two is available at every order from four onward. A finite nonempty set of costs has a least member.",
+      "quantifiers": "The order tends to infinity after taking the minimum independently at each order.",
+      "scope_and_credit": "The August comment reports the conjectured behavior. The cited adjudication refutes it for the printed formula, whose rounding follows Soifer.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Values before order four have no effect on the limit at infinity.",
+      "clause": "printed-5",
+      "conclusion": "The logarithm applies to the excess alone. Choosing the parameter two below the order eventually gives excess two, so the claim is faithfully stated but refutable.",
+      "definitions": "The target keeps three quarters as a real limiting value.",
+      "dependencies": "Subtracting the parameter from the strip ratio gives a numerator equal to the parameter times the radical minus the parameter minus one, which is positive for parameters at least two.",
+      "hypotheses": "The parameter runs from two to the order minus two. The strip denominator is strictly positive throughout.",
+      "nonvacuity": "Parameter two is available at every order from four onward. A finite nonempty set of costs has a least member.",
+      "quantifiers": "The order tends to infinity after taking the minimum independently at each order.",
+      "scope_and_credit": "The August comment reports the conjectured behavior. The cited adjudication refutes it for the printed formula, whose rounding follows Soifer.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "f0bd03460bba8e1192cfaa7c8e4fe38821830f05656498b7af90cf502f4cdb86",
+  "repository": "lean4human/L4H-20261216-232551-51BB-ExcessExponentForPrintedPolyominoCost",
+  "reviewer_operation": "site-review-fNKlhiqdftS3e2DJUW5tjUZCYD3clyi3D6bQ7art-Dw",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The order tends to infinity after taking the minimum independently at each order. The logarithm applies to the excess alone. Choosing the parameter two below the order eventually gives excess two, so the claim is faithfully stated but refutable.",
+  "source_digest": "fbde06cb93f27ec7d1776b9c17c251768a534ba69679f211159308b13027ab70",
+  "target_id": "proposition"
+}
