@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-232551-51BB-ExcessExponentForPrintedPolyominoCost",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "fd07a393fb67166ea4294da18228897fcae11c708f3b095beabea7e8e89a2ddd",
+      "source": {
+        "revision": "98fa5578c60c5a65dc55cfd28154020e6128a366",
+        "path": "README.md",
+        "sha256": "fbde06cb93f27ec7d1776b9c17c251768a534ba69679f211159308b13027ab70",
+        "authors": [
+          "Carolus"
+        ],
+        "locator": "Open Problem Garden, node 37327, comment 7011, August 1, 2011, excess exponent",
+        "prior_credit": "Carolus states the numerical claim in an August 2011 comment. Alexander Soifer defines the strict integer rounding used in the expression. The wording of the computations and the cost formula are preserved in the quotation."
+      },
+      "reading": {
+        "en": {
+          "statement": "Does $\\log(U(n)-n^2)/\\log n$ tend to $3/4$ as $n$ tends to infinity?",
+          "title": "Logarithmic exponent of the optimized polyomino excess",
+          "value": "Tests the formula as printed and documents its discrepancy with the reported computations."
+        },
+        "zh": {
+          "statement": "当 $n$ 趋于无穷时，$\\log(U(n)-n^2)/\\log n$ 是否趋于 $3/4$？",
+          "title": "最优多格骨牌表达式超额的对数指数",
+          "value": "核验印刷公式并记录它与原帖计算结果的差异。"
+        }
+      }
+    }
+  }
 }
